@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduFlow | Premium Learning</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Edu<span>Flow</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#auth">Join</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge">New Semester 2026</span>
+            <h1>Elevate Your <span>Future</span></h1>
+            <p>Expert-led courses designed to help you bridge the gap between theory and industry-standard practice.</p>
+            <div class="hero-btns">
+                <a href="#courses" class="btn btn-primary">View Courses</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="container">
+        <div class="section-header">
+            <h2>Explore Our Programs</h2>
+            <p>Choose from over 50+ professional certifications.</p>
+        </div>
+        <div class="course-grid">
+            <div class="course-card">
+                <div class="card-tag">Bestseller</div>
+                <h3>UI/UX Design Masterclass</h3>
+                <p class="instructor">by Sarah Jenkins</p>
+                <div class="card-footer">
+                    <span class="price">₹3,299</span>
+                    <span class="rating">⭐ 4.9</span>
+                </div>
+                <button class="btn-card" onclick="openDetails()">View Details</button>
+            </div>
+            <div class="course-card">
+                <h3>Advanced React Patterns</h3>
+                <p class="instructor">by David Miller</p>
+                <div class="card-footer">
+                    <span class="price">₹4,500</span>
+                    <span class="rating">⭐ 4.8</span>
+                </div>
+                <button class="btn-card" onclick="openDetails()">View Details</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="auth" class="container bg-alt">
+        <div class="auth-wrapper">
+            <div class="auth-info">
+                <h2>Ready to Start?</h2>
+                <p>Create an account to track your progress and earn certificates.</p>
+            </div>
+            <form id="registrationForm" class="auth-form">
+                <div class="input-group">
+                    <input type="text" id="regName" placeholder="Full Name" required>
+                    <input type="email" id="regEmail" placeholder="Email Address" required>
+                </div>
+                <input type="password" id="regPassword" placeholder="Password (Min. 6 chars)" required>
+                <input type="password" id="regConfirmPassword" placeholder="Confirm Password" required>
+                <button type="submit" class="btn btn-primary">Create Account</button>
+                <p id="regError" class="error-msg"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-grid container">
+            <div class="footer-info">
+                <h3>Contact Us</h3>
+                <p>📍 77 Tech Park, Silicon Valley, IN</p>
+                <p>📞 +91 8800 1122 33</p>
+                <p>✉️ hello@eduflow.io</p>
+            </div>
+            <form class="footer-form">
+                <input type="text" placeholder="Subject">
+                <textarea placeholder="Your inquiry..."></textarea>
+                <button type="button" class="btn btn-secondary">Send Message</button>
+            </form>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

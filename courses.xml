@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+    <course category="Design">
+        <name>UI/UX Design Masterclass</name>
+        <instructor>Sarah Jenkins</instructor>
+        <price currency="INR">3299</price>
+        <duration>8 Weeks</duration>
+    </course>
+    <course category="Development">
+        <name>Advanced React Patterns</name>
+        <instructor>David Miller</instructor>
+        <price currency="INR">4500</price>
+        <duration>12 Weeks</duration>
+    </course>
+</catalog>
